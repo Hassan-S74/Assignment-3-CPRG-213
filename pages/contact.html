@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hassan Health Checks - Contact Us</title>
+    <!-- style sheets -->
+    <link rel="stylesheet" href="../styles/reset.css" />
+    <link rel="stylesheet" href="../styles/styles.css" />
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <a href="../index.html" class="flex">
+        <img src="../images/image.jpg" alt="Hassan Health Checks logo" />
+        <h1>Hassan Health Checks</h1>
+      </a>
+    </header>
+    <main class="contact" id="contact-page">
+      <h2>We'd love to hear from you!</h2>
+      <form>
+        <div class="flex">
+          <label for="user-name">Your name:</label>
+          <input type="text" id="user-name" name="user-name" />
+        </div>
+        <div class="flex">
+          <label for="user-email">Your email:</label>
+          <input type="email" id="user-email" name="user-email" />
+        </div>
+        <div class="flex">
+          <label for="user-message">Your message:</label>
+          <textarea id="user-message" name="user-message"></textarea>
+        </div>
+        <button class="fake-button blue-hover" type="submit" id="submit-button">
+          Good job!
+        </button>
+      </form>
+    </main>
+    <footer>
+      <p>Hassan Health Checks &copy; 2026</p>
+      <p>Preventive Wellness &amp; Diagnostic Screening</p>
+    </footer>
+    <script src="../scripts/contact.js"></script>
+  </body>
+</html>
